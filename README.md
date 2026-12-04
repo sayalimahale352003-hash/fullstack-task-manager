@@ -143,19 +143,28 @@ Add your application screenshots here.
 Suggested screenshots:
 - Registration Page
   ```markdown
-![Login Page](Login.png)
+![Login Page](Register.png)
 - Login Page
+   ```markdown
+![Login Page](Login.png)
 - Task Dashboard
+   ```markdown
+![Login Page](TaskManager.png)
 - Create Task Page
-- Task Details Page
+   ```markdown
+![Login Page](CreateTask.png)
+- Task Delete Page
+   ```markdown
+![Login Page](Delete.png)
+- Task Detalies
+   ```markdown
+![Login Page](ViewTask.png)
+- Task Edit page
+   ```markdown
+![Login Page](EditTask.png)
+  
 
-Example:
 
-```markdown
-![Login Page](screenshots/login.png)
-
-![Task Dashboard](screenshots/dashboard.png)
-```
 
 ## 🔐 Security
 
