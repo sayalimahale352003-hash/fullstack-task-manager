@@ -164,8 +164,6 @@ Suggested screenshots:
 ![Login Page](EditTask.png)
   
 
-
-
 ## 🔐 Security
 
 - Passwords are securely hashed using bcrypt.
@@ -173,11 +171,6 @@ Suggested screenshots:
 - Users can access only their own tasks.
 - Environment variables are used for sensitive configuration.
 
-## 👩‍💻 Author
-
-**Sayali Mahale**
-
-- GitHub: https://github.com/sayalimahale352003-hash
 
 ## 📄 License
 
