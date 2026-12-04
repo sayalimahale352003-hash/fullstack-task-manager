@@ -1,23 +1,173 @@
-# Full-Stack Task Management App
+# Full Stack Task Management Application
 
-This corrected project includes:
-- `task-management-api/` — Node.js, Express, PostgreSQL and JWT backend
-- `task-management-react/` — React, Vite and React Router frontend
+A responsive full-stack Task Management Application built using React.js, Node.js, Express.js, and SQLite. The application allows users to register, log in, and manage their personal tasks with secure JWT authentication.
 
-## Start the backend
-1. Open a terminal in `task-management-api`.
-2. Copy `.env.example` to `.env` and configure your PostgreSQL `DATABASE_URL` and `JWT_SECRET`.
-3. Run `npm install`.
-4. Run `npm run dev`.
+## 🚀 Features
 
-## Start the frontend
-1. Open a second terminal in `task-management-react`.
-2. Run `npm install`.
-3. Copy `.env.example` to `.env`.
-4. Run `npm run dev`.
-5. Open the local URL shown by Vite (usually `http://localhost:5173`).
+### Backend
+- User registration and login
+- Password hashing using bcrypt
+- JWT-based authentication
+- Protected API routes
+- Create, read, update, and delete tasks (CRUD)
+- User-specific task management
+- Input validation
+- SQLite database integration
 
-The frontend API setting is the backend root URL (`http://localhost:5000`), not a URL ending in `/api`.
+### Frontend
+- Responsive React.js user interface
+- User registration and login pages
+- Task listing and task details
+- Create and edit tasks
+- Delete tasks
+- Task status management
+- API integration using Axios
+- Loading and error handling
+- Client-side form validation
+- Navigation using React Router
 
-## Security note
-Local `.env` files, dependency folders (`node_modules`) and Git internals are intentionally not included. Create your own `.env` from each `.env.example`. Never upload database passwords or JWT secrets to GitHub.
+## 🛠️ Technologies Used
+
+| Frontend | Backend | Database & Tools |
+|---|---|---|
+| React.js | Node.js | SQLite |
+| Vite | Express.js | Git & GitHub |
+| React Router | JWT | Postman |
+| JavaScript | bcryptjs | npm |
+| CSS3 | REST API | VS Code |
+
+## 📁 Project Structure
+
+```text
+fullstack-task-manager/
+│
+├── task-management-api/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   └── routes/
+│   ├── .env.example
+│   ├── package.json
+│   └── README.md
+│
+├── task-management-react/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── App.jsx
+│   │   ├── api.js
+│   │   └── style.css
+│   ├── .env.example
+│   ├── package.json
+│   └── README.md
+│
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/sayalimahale352003-hash/fullstack-task-manager.git
+cd fullstack-task-manager
+```
+
+### 2. Backend Setup
+
+Open a terminal:
+
+```bash
+cd task-management-api
+npm install
+```
+
+Configure your environment variables using `.env.example` as a reference. Create a `.env` file and provide the required values.
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+The backend runs at:
+
+`http://localhost:5000`
+
+### 3. Frontend Setup
+
+Open another terminal:
+
+```bash
+cd task-management-react
+npm install
+```
+
+Create a `.env` file using `.env.example` and configure the backend API URL according to the variable expected by the frontend.
+
+Start the frontend:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🔗 API Endpoints
+
+### Authentication
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Login user |
+
+### Tasks
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/tasks` | Get all user tasks |
+| POST | `/api/tasks` | Create a new task |
+| GET | `/api/tasks/:id` | Get task details |
+| PUT | `/api/tasks/:id` | Update a task |
+| DELETE | `/api/tasks/:id` | Delete a task |
+
+Protected task endpoints require a valid JWT authentication token.
+
+## 📸 Screenshots
+
+Add your application screenshots here.
+
+Suggested screenshots:
+- Registration Page
+- Login Page
+- Task Dashboard
+- Create Task Page
+- Task Details Page
+
+Example:
+
+```markdown
+![Login Page](screenshots/login.png)
+
+![Task Dashboard](screenshots/dashboard.png)
+```
+
+## 🔐 Security
+
+- Passwords are securely hashed using bcrypt.
+- JWT authentication protects private task routes.
+- Users can access only their own tasks.
+- Environment variables are used for sensitive configuration.
+
+## 👩‍💻 Author
+
+**Sayali Mahale**
+
+- GitHub: https://github.com/sayalimahale352003-hash
+
+## 📄 License
+
+This project is developed for educational and internship task purposes.
