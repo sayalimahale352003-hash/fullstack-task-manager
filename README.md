@@ -155,7 +155,7 @@ Suggested screenshots:
 ![Login Page](CreateTask.png)
 - Task Delete Page
    ```markdown
-![Login Page](Delete.png)
+![Login Page](DeleteTask.png)
 - Task Detalies
    ```markdown
 ![Login Page](ViewTask.png)
