@@ -1,4 +1,4 @@
-# WA-4 Full-Stack Task Management App
+# Full-Stack Task Management App
 
 This corrected project includes:
 - `task-management-api/` — Node.js, Express, PostgreSQL and JWT backend
