@@ -1,0 +1,57 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; background: #f4f6f9; color: #222; }
+a { text-decoration: none; color: inherit; }
+button, input, textarea, select { font-family: inherit; }
+.navbar { background: #111827; color: white; }
+.nav-content { max-width: 1100px; margin: auto; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 21px; font-weight: bold; }
+.nav-links { display: flex; align-items: center; gap: 20px; }
+.nav-links a { color: white; }
+.logout-btn { border: 0; background: #dc2626; color: white; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+.container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+.auth-wrapper { min-height: 75vh; display: flex; justify-content: center; align-items: center; }
+.form-page { max-width: 650px; margin: 30px auto; }
+.form-card { width: 100%; max-width: 450px; margin: auto; background: white; padding: 32px; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+.form-card h1 { margin-bottom: 8px; }
+.subtitle { color: #666; margin-bottom: 25px; }
+.form-card label { display: block; margin: 15px 0 7px; font-weight: bold; }
+.form-card input, .form-card textarea, .form-card select { width: 100%; padding: 12px; border: 1px solid #d1d5db; border-radius: 7px; outline: none; }
+.form-card input:focus, .form-card textarea:focus, .form-card select:focus { border-color: #2563eb; }
+.primary-btn { display: inline-block; background: #2563eb; color: white; border: none; padding: 11px 18px; border-radius: 7px; cursor: pointer; font-weight: bold; }
+.form-card .primary-btn { width: 100%; margin-top: 22px; }
+.primary-btn:disabled { opacity: .6; cursor: not-allowed; }
+.secondary-btn { display: inline-block; background: #e5e7eb; color: #111827; border: none; padding: 10px 16px; border-radius: 7px; cursor: pointer; }
+.danger-btn { background: #dc2626; color: white; border: none; padding: 10px 16px; border-radius: 7px; cursor: pointer; }
+.switch-text { text-align: center; margin-top: 20px; color: #555; }
+.switch-text a { color: #2563eb; font-weight: bold; }
+.error { background: #fee2e2; color: #991b1b; padding: 12px; border-radius: 7px; margin: 15px 0; }
+.status { text-align: center; padding: 60px; font-size: 18px; }
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.page-header p { color: #666; margin-top: 5px; }
+.link-btn { text-align: center; }
+.task-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.task-card { background: white; padding: 22px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,.07); }
+.task-card h2 { font-size: 20px; }
+.task-card p { color: #666; line-height: 1.6; margin: 15px 0; }
+.task-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.status-badge { display: inline-block; padding: 5px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; white-space: nowrap; }
+.status-badge.pending { background: #fef3c7; color: #92400e; }
+.status-badge.in-progress { background: #dbeafe; color: #1e40af; }
+.status-badge.completed { background: #dcfce7; color: #166534; }
+.task-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.empty { background: white; text-align: center; padding: 60px 20px; border-radius: 12px; }
+.empty p { margin: 10px 0 25px; color: #666; }
+.details-card { max-width: 750px; margin: 30px auto; background: white; padding: 35px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,.07); }
+.details-card h1 { margin-bottom: 15px; }
+.details-section { margin-top: 30px; }
+.details-section h3 { margin-bottom: 8px; }
+.details-section p { color: #666; line-height: 1.6; }
+.form-actions { display: flex; gap: 10px; margin-top: 20px; }
+@media (max-width: 600px) {
+  .nav-content { flex-direction: column; gap: 15px; }
+  .nav-links { gap: 12px; flex-wrap: wrap; justify-content: center; }
+  .container { padding: 25px 15px; }
+  .page-header { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .task-top { flex-direction: column; }
+  .form-card, .details-card { padding: 22px; }
+}
