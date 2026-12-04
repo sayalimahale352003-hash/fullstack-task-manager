@@ -142,6 +142,8 @@ Add your application screenshots here.
 
 Suggested screenshots:
 - Registration Page
+  ```markdown
+![Login Page](screenshots/Login.png)
 - Login Page
 - Task Dashboard
 - Create Task Page
